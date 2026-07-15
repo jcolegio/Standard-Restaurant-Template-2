@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Neon Noodle Co.</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#34E4EA" stroke-width="2"/>
+        <path d="M12 18c3 6 13 6 16 0" stroke="#FF2E8A" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="16" cy="14" r="1.6" fill="#FFD23F"/>
+        <circle cx="24" cy="14" r="1.6" fill="#FFD23F"/>
+      </svg>
+      Neon Noodle Co.
+    </a>
+    <ul class="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap" style="padding:60px 0 20px;">
+    <p class="eyebrow">Contact</p>
+    <h1>Come find us on Lantern Alley.</h1>
+  </section>
+
+  <section class="wrap section contact-grid" style="border-top:none;">
+    <div>
+      <p class="eyebrow">Details</p>
+      <h2>Say hello.</h2>
+      <p style="opacity:.8;">Questions about the menu, private groups, or press — send a message and we'll get back to you within a day.</p>
+      <ul class="info-list">
+        <li>88 Lantern Alley, your city</li>
+        <li>(555) 309-8842</li>
+        <li>hello@neonnoodle.example</li>
+        <li>Open daily, 5pm – 2am</li>
+      </ul>
+    </div>
+
+    <form class="card" id="contact-form" novalidate>
+      <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+        <p class="error-msg">Please tell us your name.</p>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+        <p class="error-msg">Please enter a valid email address.</p>
+      </div>
+      <div class="field">
+        <label for="topic">Reason for reaching out</label>
+        <select id="topic" name="topic">
+          <option>General question</option>
+          <option>Group booking</option>
+          <option>Feedback</option>
+          <option>Press</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+        <p class="error-msg">Please add a short message.</p>
+      </div>
+      <button class="btn btn-solid" type="submit">Send Message</button>
+      <p class="submit-note" id="submit-note"></p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-row">
+    <div>
+      <p class="eyebrow">Neon Noodle Co.</p>
+      <p class="fine">88 Lantern Alley · Open daily, 5pm–2am</p>
+    </div>
+    <p class="fine">&copy; 2026 Neon Noodle Co. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

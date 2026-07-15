@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — Neon Noodle Co.</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="18" stroke="#34E4EA" stroke-width="2"/>
+        <path d="M12 18c3 6 13 6 16 0" stroke="#FF2E8A" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="16" cy="14" r="1.6" fill="#FFD23F"/>
+        <circle cx="24" cy="14" r="1.6" fill="#FFD23F"/>
+      </svg>
+      Neon Noodle Co.
+    </a>
+    <ul class="navlinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="testimonials.html">Testimonials</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap" style="padding:60px 0 0;">
+    <p class="eyebrow">The Menu</p>
+    <h1>Pick a bowl, any bowl.</h1>
+  </section>
+
+  <section class="wrap section" style="border-top:none;padding-top:30px;">
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="ramen">Ramen</button>
+      <button class="filter-btn" data-filter="sides">Sides</button>
+      <button class="filter-btn" data-filter="drinks">Drinks</button>
+    </div>
+
+    <div class="menu-grid">
+      <div class="menu-card show" data-cat="ramen">
+        <div class="menu-card-top"><h3>Tonkotsu Classic</h3><span class="price">$14</span></div>
+        <p class="tag-pill">Ramen</p>
+        <p>18-hour pork broth, chashu, ajitama egg, scallion, wood-ear mushroom.</p>
+      </div>
+      <div class="menu-card show" data-cat="ramen">
+        <div class="menu-card-top"><h3>Spicy Miso</h3><span class="price">$15</span></div>
+        <p class="tag-pill">Ramen</p>
+        <p>Red miso tare, chili oil, ground pork, bean sprout, corn.</p>
+      </div>
+      <div class="menu-card show" data-cat="ramen">
+        <div class="menu-card-top"><h3>Shoyu Yuzu</h3><span class="price">$14</span></div>
+        <p class="tag-pill">Ramen</p>
+        <p>Clear soy broth, yuzu zest, bamboo shoot, nori, chicken chashu.</p>
+      </div>
+      <div class="menu-card show" data-cat="ramen">
+        <div class="menu-card-top"><h3>Vegan Shiitake</h3><span class="price">$14</span></div>
+        <p class="tag-pill">Ramen · Vegan</p>
+        <p>Shiitake-kombu broth, tofu, seasonal greens, chili crisp.</p>
+      </div>
+      <div class="menu-card show" data-cat="sides">
+        <div class="menu-card-top"><h3>Karaage</h3><span class="price">$8</span></div>
+        <p class="tag-pill">Sides</p>
+        <p>Marinated fried chicken thigh, kewpie mayo, shichimi.</p>
+      </div>
+      <div class="menu-card show" data-cat="sides">
+        <div class="menu-card-top"><h3>Gyoza (6pc)</h3><span class="price">$7</span></div>
+        <p class="tag-pill">Sides</p>
+        <p>Pan-seared pork &amp; cabbage dumplings, chili vinegar.</p>
+      </div>
+      <div class="menu-card show" data-cat="drinks">
+        <div class="menu-card-top"><h3>Yuzu Highball</h3><span class="price">$9</span></div>
+        <p class="tag-pill">Drinks</p>
+        <p>Shochu, yuzu, soda, candied ginger.</p>
+      </div>
+      <div class="menu-card show" data-cat="drinks">
+        <div class="menu-card-top"><h3>Ramune Float</h3><span class="price">$6</span></div>
+        <p class="tag-pill">Drinks</p>
+        <p>Original ramune with a scoop of vanilla soft-serve.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-row">
+    <div>
+      <p class="eyebrow">Neon Noodle Co.</p>
+      <p class="fine">88 Lantern Alley · Open daily, 5pm–2am</p>
+    </div>
+    <p class="fine">&copy; 2026 Neon Noodle Co. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
